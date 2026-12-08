@@ -1,7 +1,7 @@
 id: AzureCloud.southeastus3
 name: AzureCloud.southeastus3
 metadata:
-  change_number: 17
+  change_number: 18
   region: southeastus3
   platform: Azure
   system_service: ""
@@ -51,6 +51,7 @@ address_prefixes:
     - 2603:1061:1018:a8::/63
     - 2603:1061:1018:aa::/64
     - 2603:1061:1312:5800::/54
+    - 2603:1061:1600:b110::/60
     - 2603:1061:174a::/63
     - 2603:1063:2206:4c::/64
   ipv4:
@@ -96,9 +97,10 @@ address_prefixes:
     - 2603:1061:1018:a8::/63
     - 2603:1061:1018:aa::/64
     - 2603:1061:1312:5800::/54
+    - 2603:1061:1600:b110::/60
     - 2603:1061:174a::/63
     - 2603:1063:2206:4c::/64
   counts:
-    total: 43
+    total: 44
     ipv4: 29
-    ipv6: 14
+    ipv6: 15

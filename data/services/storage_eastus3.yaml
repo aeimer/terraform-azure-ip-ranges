@@ -1,7 +1,7 @@
 id: Storage.EastUS3
 name: Storage.EastUS3
 metadata:
-  change_number: 8
+  change_number: 9
   region: eastus3
   platform: Azure
   system_service: AzureStorage
@@ -19,6 +19,7 @@ address_prefixes:
     - 57.163.70.0/23
     - 57.163.110.0/23
     - 57.163.114.0/23
+    - 57.163.120.0/23
     - 135.130.0.0/23
     - 135.130.2.0/24
     - 135.130.219.0/24
@@ -37,6 +38,7 @@ address_prefixes:
     - 57.163.70.0/23
     - 57.163.110.0/23
     - 57.163.114.0/23
+    - 57.163.120.0/23
     - 135.130.0.0/23
     - 135.130.2.0/24
     - 135.130.219.0/24
@@ -49,6 +51,6 @@ address_prefixes:
   ipv6:
     - 2603:1030:1403::/48
   counts:
-    total: 17
-    ipv4: 16
+    total: 18
+    ipv4: 17
     ipv6: 1

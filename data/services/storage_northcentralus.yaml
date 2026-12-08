@@ -1,7 +1,7 @@
 id: Storage.NorthCentralUS
 name: Storage.NorthCentralUS
 metadata:
-  change_number: 23
+  change_number: 24
   region: northcentralus
   platform: Azure
   system_service: AzureStorage
@@ -63,6 +63,7 @@ address_prefixes:
     - 57.150.30.0/23
     - 57.150.66.0/23
     - 57.150.102.0/23
+    - 57.163.116.0/23
     - 135.130.4.0/23
     - 135.130.18.0/23
     - 135.130.20.0/24
@@ -134,6 +135,7 @@ address_prefixes:
     - 57.150.30.0/23
     - 57.150.66.0/23
     - 57.150.102.0/23
+    - 57.163.116.0/23
     - 135.130.4.0/23
     - 135.130.18.0/23
     - 135.130.20.0/24
@@ -155,6 +157,6 @@ address_prefixes:
     - 2603:1030:609:8040::/62
     - 2603:1030:609:8044::/64
   counts:
-    total: 70
-    ipv4: 66
+    total: 71
+    ipv4: 67
     ipv6: 4

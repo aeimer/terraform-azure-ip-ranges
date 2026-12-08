@@ -1,7 +1,7 @@
 id: PowerBI.SaudiArabiaEast
 name: PowerBI.SaudiArabiaEast
 metadata:
-  change_number: 1
+  change_number: 2
   region: saudiarabiaeast
   platform: Azure
   system_service: PowerBI
@@ -16,6 +16,7 @@ address_prefixes:
     - 48.197.87.142/31
     - 48.197.89.192/30
     - 48.197.89.200/29
+    - 48.197.167.64/28
     - 2603:1040:1a02:2::740/122
     - 2603:1040:1a02:3::100/123
   ipv4:
@@ -23,10 +24,11 @@ address_prefixes:
     - 48.197.87.142/31
     - 48.197.89.192/30
     - 48.197.89.200/29
+    - 48.197.167.64/28
   ipv6:
     - 2603:1040:1a02:2::740/122
     - 2603:1040:1a02:3::100/123
   counts:
-    total: 6
-    ipv4: 4
+    total: 7
+    ipv4: 5
     ipv6: 2

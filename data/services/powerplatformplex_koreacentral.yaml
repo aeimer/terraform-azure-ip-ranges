@@ -1,7 +1,7 @@
 id: PowerPlatformPlex.KoreaCentral
 name: PowerPlatformPlex.KoreaCentral
 metadata:
-  change_number: 7
+  change_number: 8
   region: koreacentral
   platform: Azure
   system_service: PowerPlatformPlex
@@ -13,6 +13,7 @@ address_prefixes:
     - 4.181.26.80/29
     - 4.218.236.128/28
     - 4.230.161.128/25
+    - 4.230.192.0/25
     - 20.200.198.200/29
     - 20.200.199.88/29
     - 72.155.105.192/26
@@ -22,6 +23,7 @@ address_prefixes:
     - 4.181.26.80/29
     - 4.218.236.128/28
     - 4.230.161.128/25
+    - 4.230.192.0/25
     - 20.200.198.200/29
     - 20.200.199.88/29
     - 72.155.105.192/26
@@ -29,6 +31,6 @@ address_prefixes:
   ipv6:
     - 2603:1061:2004:1800::/57
   counts:
-    total: 8
-    ipv4: 7
+    total: 9
+    ipv4: 8
     ipv6: 1

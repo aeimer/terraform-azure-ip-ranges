@@ -1,7 +1,7 @@
 id: AzureCloud.usstagec
 name: AzureCloud.usstagec
 metadata:
-  change_number: 28
+  change_number: 29
   region: usstagec
   platform: Azure
   system_service: ""
@@ -91,6 +91,7 @@ address_prefixes:
     - 2603:1036:3000:1a0::/59
     - 2603:1037:1:1a0::/59
     - 2603:1061:1312:5000::/54
+    - 2603:1061:1600:b0f0::/60
     - 2603:1061:1701::/48
     - 2603:1061:2010:25::/64
     - 2603:1061:2011:25::/64
@@ -177,10 +178,11 @@ address_prefixes:
     - 2603:1036:3000:1a0::/59
     - 2603:1037:1:1a0::/59
     - 2603:1061:1312:5000::/54
+    - 2603:1061:1600:b0f0::/60
     - 2603:1061:1701::/48
     - 2603:1061:2010:25::/64
     - 2603:1061:2011:25::/64
   counts:
-    total: 84
+    total: 85
     ipv4: 47
-    ipv6: 37
+    ipv6: 38
