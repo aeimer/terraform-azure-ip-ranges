@@ -1,7 +1,7 @@
 id: AzureIoTHub.WestUS2
 name: AzureIoTHub.WestUS2
 metadata:
-  change_number: 2
+  change_number: 3
   region: westus2
   platform: Azure
   system_service: AzureIoTHub
@@ -13,7 +13,6 @@ address_prefixes:
     - 40.64.134.0/25
     - 40.78.245.32/27
     - 40.78.251.160/27
-    - 52.151.6.77/32
     - 52.158.236.252/32
     - 52.175.221.106/32
     - 57.173.195.164/30
@@ -37,7 +36,6 @@ address_prefixes:
     - 40.64.134.0/25
     - 40.78.245.32/27
     - 40.78.251.160/27
-    - 52.151.6.77/32
     - 52.158.236.252/32
     - 52.175.221.106/32
     - 57.173.195.164/30
@@ -57,6 +55,6 @@ address_prefixes:
     - 2603:1030:c06:802::240/123
     - 2603:1030:c06:c02::240/123
   counts:
-    total: 23
-    ipv4: 14
+    total: 22
+    ipv4: 13
     ipv6: 9

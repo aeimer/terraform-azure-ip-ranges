@@ -1,7 +1,7 @@
 id: AzureCloud.usstagee
 name: AzureCloud.usstagee
 metadata:
-  change_number: 19
+  change_number: 20
   region: usstagee
   platform: Azure
   system_service: ""
@@ -96,6 +96,7 @@ address_prefixes:
     - 2603:1061:1700::/48
     - 2603:1061:2010:27::/64
     - 2603:1061:2011:27::/64
+    - 2603:1063:2001:b090::/60
   ipv4:
     - 13.105.102.176/28
     - 13.105.103.176/28
@@ -184,7 +185,8 @@ address_prefixes:
     - 2603:1061:1700::/48
     - 2603:1061:2010:27::/64
     - 2603:1061:2011:27::/64
+    - 2603:1063:2001:b090::/60
   counts:
-    total: 86
+    total: 87
     ipv4: 53
-    ipv6: 33
+    ipv6: 34

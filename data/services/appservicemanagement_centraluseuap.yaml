@@ -5,7 +5,8 @@ metadata:
   region: centraluseuap
   platform: Azure
   system_service: AzureAppServiceManagement
-  network_features: []
+  network_features:
+    - NSG
 address_prefixes:
   all:
     - 20.45.242.144/28

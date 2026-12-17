@@ -1,7 +1,7 @@
 id: AzureCloud.southcentralus2
 name: AzureCloud.southcentralus2
 metadata:
-  change_number: 28
+  change_number: 29
   region: southcentralus2
   platform: Azure
   system_service: ""
@@ -48,6 +48,7 @@ address_prefixes:
     - 2603:1061:1312:4c00::/54
     - 2603:1061:1600:b0e0::/60
     - 2603:1061:1747::/63
+    - 2603:1063:2001:b0e0::/60
     - 2603:1063:2200:3c::/64
   ipv4:
     - 20.20.47.128/27
@@ -89,8 +90,9 @@ address_prefixes:
     - 2603:1061:1312:4c00::/54
     - 2603:1061:1600:b0e0::/60
     - 2603:1061:1747::/63
+    - 2603:1063:2001:b0e0::/60
     - 2603:1063:2200:3c::/64
   counts:
-    total: 39
+    total: 40
     ipv4: 26
-    ipv6: 13
+    ipv6: 14

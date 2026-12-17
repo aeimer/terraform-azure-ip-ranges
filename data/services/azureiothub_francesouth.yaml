@@ -1,7 +1,7 @@
 id: AzureIoTHub.FranceSouth
 name: AzureIoTHub.FranceSouth
 metadata:
-  change_number: 2
+  change_number: 3
   region: southfrance
   platform: Azure
   system_service: AzureIoTHub
@@ -11,7 +11,6 @@ address_prefixes:
     - 40.79.180.96/27
     - 51.105.91.128/25
     - 51.105.92.0/27
-    - 52.136.132.236/32
     - 98.66.23.168/29
     - 98.66.23.192/26
     - 98.66.25.0/25
@@ -23,7 +22,6 @@ address_prefixes:
     - 40.79.180.96/27
     - 51.105.91.128/25
     - 51.105.92.0/27
-    - 52.136.132.236/32
     - 98.66.23.168/29
     - 98.66.23.192/26
     - 98.66.25.0/25
@@ -33,6 +31,6 @@ address_prefixes:
     - 2603:1020:905:a::680/121
     - 2603:1020:905:402::300/123
   counts:
-    total: 11
-    ipv4: 7
+    total: 10
+    ipv4: 6
     ipv6: 4

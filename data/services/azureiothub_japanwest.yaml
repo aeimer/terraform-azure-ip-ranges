@@ -1,7 +1,7 @@
 id: AzureIoTHub.JapanWest
 name: AzureIoTHub.JapanWest
 metadata:
-  change_number: 4
+  change_number: 5
   region: japanwest
   platform: Azure
   system_service: AzureIoTHub
@@ -10,9 +10,6 @@ address_prefixes:
   all:
     - 4.190.144.224/27
     - 20.18.179.160/27
-    - 23.100.105.192/32
-    - 40.74.66.139/32
-    - 40.74.125.44/32
     - 40.80.62.64/27
     - 40.80.62.128/25
     - 40.80.176.64/27
@@ -28,9 +25,6 @@ address_prefixes:
   ipv4:
     - 4.190.144.224/27
     - 20.18.179.160/27
-    - 23.100.105.192/32
-    - 40.74.66.139/32
-    - 40.74.125.44/32
     - 40.80.62.64/27
     - 40.80.62.128/25
     - 40.80.176.64/27
@@ -45,6 +39,6 @@ address_prefixes:
     - 2603:1040:606:800::120/123
     - 2603:1040:606:c00::c0/123
   counts:
-    total: 17
-    ipv4: 11
+    total: 14
+    ipv4: 8
     ipv6: 6

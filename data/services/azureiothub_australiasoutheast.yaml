@@ -1,7 +1,7 @@
 id: AzureIoTHub.AustraliaSoutheast
 name: AzureIoTHub.AustraliaSoutheast
 metadata:
-  change_number: 2
+  change_number: 3
   region: australiasoutheast
   platform: Azure
   system_service: AzureIoTHub
@@ -13,7 +13,6 @@ address_prefixes:
     - 4.199.29.128/30
     - 13.70.182.204/32
     - 13.70.182.210/32
-    - 13.73.115.51/32
     - 13.77.53.128/27
     - 20.42.230.160/27
     - 20.42.231.0/25
@@ -27,7 +26,6 @@ address_prefixes:
     - 4.199.29.128/30
     - 13.70.182.204/32
     - 13.70.182.210/32
-    - 13.73.115.51/32
     - 13.77.53.128/27
     - 20.42.230.160/27
     - 20.42.231.0/25
@@ -37,6 +35,6 @@ address_prefixes:
     - 2603:1010:207:5::7e0/123
     - 2603:1010:207:6::280/122
   counts:
-    total: 13
-    ipv4: 9
+    total: 12
+    ipv4: 8
     ipv6: 4

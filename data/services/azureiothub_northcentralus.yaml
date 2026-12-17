@@ -1,7 +1,7 @@
 id: AzureIoTHub.NorthCentralUS
 name: AzureIoTHub.NorthCentralUS
 metadata:
-  change_number: 3
+  change_number: 4
   region: northcentralus
   platform: Azure
   system_service: AzureIoTHub
@@ -16,9 +16,7 @@ address_prefixes:
     - 20.125.171.160/27
     - 20.125.203.160/27
     - 23.96.222.45/32
-    - 23.96.223.89/32
     - 52.162.111.64/27
-    - 157.55.253.43/32
     - 2603:1030:608:17::148/126
     - 2603:1030:608:17::160/123
     - 2603:1030:608:17::180/122
@@ -34,9 +32,7 @@ address_prefixes:
     - 20.125.171.160/27
     - 20.125.203.160/27
     - 23.96.222.45/32
-    - 23.96.223.89/32
     - 52.162.111.64/27
-    - 157.55.253.43/32
   ipv6:
     - 2603:1030:608:17::148/126
     - 2603:1030:608:17::160/123
@@ -45,6 +41,6 @@ address_prefixes:
     - 2603:1030:608:800::e0/123
     - 2603:1030:608:c00::e0/123
   counts:
-    total: 17
-    ipv4: 11
+    total: 15
+    ipv4: 9
     ipv6: 6
