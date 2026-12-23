@@ -1,7 +1,7 @@
 id: AzureCloud.northeurope
 name: AzureCloud.northeurope
 metadata:
-  change_number: 162
+  change_number: 163
   region: northeurope
   platform: Azure
   system_service: ""
@@ -165,6 +165,8 @@ address_prefixes:
     - 40.79.204.0/27
     - 40.79.204.32/28
     - 40.79.204.64/27
+    - 40.81.97.156/32
+    - 40.81.97.159/32
     - 40.85.0.0/17
     - 40.85.128.0/20
     - 40.87.128.0/19
@@ -635,6 +637,8 @@ address_prefixes:
     - 40.79.204.0/27
     - 40.79.204.32/28
     - 40.79.204.64/27
+    - 40.81.97.156/32
+    - 40.81.97.159/32
     - 40.85.0.0/17
     - 40.85.128.0/20
     - 40.87.128.0/19
@@ -951,6 +955,6 @@ address_prefixes:
     - 2a01:111:f403:da00::/64
     - 2a01:111:f403:e200::/64
   counts:
-    total: 469
-    ipv4: 419
+    total: 471
+    ipv4: 421
     ipv6: 50

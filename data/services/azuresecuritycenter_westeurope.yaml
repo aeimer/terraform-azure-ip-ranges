@@ -1,7 +1,7 @@
 id: AzureSecurityCenter.WestEurope
 name: AzureSecurityCenter.WestEurope
 metadata:
-  change_number: 4
+  change_number: 5
   region: westeurope
   platform: Azure
   system_service: AzureSecurityCenter
@@ -14,6 +14,10 @@ address_prefixes:
     - 50.85.247.128/25
     - 52.178.17.32/27
     - 57.153.216.0/24
+    - 72.145.145.176/29
+    - 72.145.146.64/27
+    - 72.145.146.152/29
+    - 72.145.146.192/27
     - 128.251.169.0/24
     - 128.251.170.0/23
     - 172.211.127.64/26
@@ -24,11 +28,15 @@ address_prefixes:
     - 50.85.247.128/25
     - 52.178.17.32/27
     - 57.153.216.0/24
+    - 72.145.145.176/29
+    - 72.145.146.64/27
+    - 72.145.146.152/29
+    - 72.145.146.192/27
     - 128.251.169.0/24
     - 128.251.170.0/23
     - 172.211.127.64/26
   ipv6: []
   counts:
-    total: 9
-    ipv4: 9
+    total: 13
+    ipv4: 13
     ipv6: 0

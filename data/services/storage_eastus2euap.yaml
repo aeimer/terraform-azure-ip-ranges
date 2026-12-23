@@ -1,7 +1,7 @@
 id: Storage.EastUS2EUAP
 name: Storage.EastUS2EUAP
 metadata:
-  change_number: 24
+  change_number: 25
   region: eastus2euap
   platform: Azure
   system_service: AzureStorage
@@ -67,6 +67,7 @@ address_prefixes:
     - 57.150.50.0/23
     - 57.150.64.0/23
     - 57.150.206.0/23
+    - 57.163.124.0/23
     - 135.130.25.0/27
     - 135.130.25.32/27
     - 135.130.25.64/27
@@ -131,6 +132,7 @@ address_prefixes:
     - 57.150.50.0/23
     - 57.150.64.0/23
     - 57.150.206.0/23
+    - 57.163.124.0/23
     - 135.130.25.0/27
     - 135.130.25.32/27
     - 135.130.25.64/27
@@ -141,6 +143,6 @@ address_prefixes:
     - 2603:1030:410:8000::/60
     - 2603:1030:410:8010::/64
   counts:
-    total: 63
-    ipv4: 60
+    total: 64
+    ipv4: 61
     ipv6: 3

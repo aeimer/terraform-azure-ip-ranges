@@ -1,7 +1,7 @@
 id: AzureCloud.westeurope
 name: AzureCloud.westeurope
 metadata:
-  change_number: 209
+  change_number: 210
   region: westeurope
   platform: Azure
   system_service: ""
@@ -212,6 +212,8 @@ address_prefixes:
     - 40.79.205.192/27
     - 40.79.205.224/28
     - 40.79.206.0/27
+    - 40.81.97.157/32
+    - 40.81.97.160/32
     - 40.82.92.0/22
     - 40.87.184.0/22
     - 40.90.17.64/27
@@ -769,6 +771,8 @@ address_prefixes:
     - 40.79.205.192/27
     - 40.79.205.224/28
     - 40.79.206.0/27
+    - 40.81.97.157/32
+    - 40.81.97.160/32
     - 40.82.92.0/22
     - 40.87.184.0/22
     - 40.90.17.64/27
@@ -1125,6 +1129,6 @@ address_prefixes:
     - 2a01:111:f403:da01::/64
     - 2a01:111:f403:e201::/64
   counts:
-    total: 556
-    ipv4: 504
+    total: 558
+    ipv4: 506
     ipv6: 52

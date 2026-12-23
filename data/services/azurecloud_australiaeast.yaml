@@ -1,7 +1,7 @@
 id: AzureCloud.australiaeast
 name: AzureCloud.australiaeast
 metadata:
-  change_number: 143
+  change_number: 144
   region: australiaeast
   platform: Azure
   system_service: ""
@@ -141,7 +141,8 @@ address_prefixes:
     - 40.120.178.0/24
     - 40.120.179.0/26
     - 40.120.179.64/28
-    - 40.120.179.80/30
+    - 40.120.179.80/29
+    - 40.120.179.88/31
     - 40.126.14.0/25
     - 40.126.39.0/24
     - 40.126.224.0/19
@@ -408,7 +409,8 @@ address_prefixes:
     - 40.120.178.0/24
     - 40.120.179.0/26
     - 40.120.179.64/28
-    - 40.120.179.80/30
+    - 40.120.179.80/29
+    - 40.120.179.88/31
     - 40.126.14.0/25
     - 40.126.39.0/24
     - 40.126.224.0/19
@@ -545,6 +547,6 @@ address_prefixes:
     - 2a01:111:f403:dc0d::/64
     - 2a01:111:f403:e40d::/64
   counts:
-    total: 266
-    ipv4: 215
+    total: 267
+    ipv4: 216
     ipv6: 51

@@ -1,7 +1,7 @@
 id: AzureSecurityCenter.EastUS2
 name: AzureSecurityCenter.EastUS2
 metadata:
-  change_number: 4
+  change_number: 5
   region: eastus2
   platform: Azure
   system_service: AzureSecurityCenter
@@ -17,6 +17,10 @@ address_prefixes:
     - 130.213.129.0/25
     - 130.213.129.128/27
     - 135.237.168.0/24
+    - 172.151.132.128/27
+    - 172.151.132.160/29
+    - 172.176.17.40/29
+    - 172.176.17.64/27
   ipv4:
     - 20.44.19.128/27
     - 40.84.90.128/25
@@ -27,8 +31,12 @@ address_prefixes:
     - 130.213.129.0/25
     - 130.213.129.128/27
     - 135.237.168.0/24
+    - 172.151.132.128/27
+    - 172.151.132.160/29
+    - 172.176.17.40/29
+    - 172.176.17.64/27
   ipv6: []
   counts:
-    total: 9
-    ipv4: 9
+    total: 13
+    ipv4: 13
     ipv6: 0

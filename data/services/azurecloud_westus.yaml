@@ -1,7 +1,7 @@
 id: AzureCloud.westus
 name: AzureCloud.westus
 metadata:
-  change_number: 153
+  change_number: 154
   region: westus
   platform: Azure
   system_service: ""
@@ -160,6 +160,8 @@ address_prefixes:
     - 40.79.204.128/27
     - 40.80.152.0/21
     - 40.81.0.0/20
+    - 40.81.97.158/32
+    - 40.81.97.161/32
     - 40.82.248.0/21
     - 40.83.128.0/17
     - 40.85.144.0/20
@@ -668,6 +670,8 @@ address_prefixes:
     - 40.79.204.128/27
     - 40.80.152.0/21
     - 40.81.0.0/20
+    - 40.81.97.158/32
+    - 40.81.97.161/32
     - 40.82.248.0/21
     - 40.83.128.0/17
     - 40.85.144.0/20
@@ -1027,6 +1031,6 @@ address_prefixes:
     - 2a01:111:f403:e000::/63
     - 2a01:111:f403:f800::/62
   counts:
-    total: 507
-    ipv4: 445
+    total: 509
+    ipv4: 447
     ipv6: 62

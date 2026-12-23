@@ -1,7 +1,7 @@
 id: AzureCloud.israelcentral
 name: AzureCloud.israelcentral
 metadata:
-  change_number: 57
+  change_number: 58
   region: israelcentral
   platform: Azure
   system_service: ""
@@ -76,6 +76,7 @@ address_prefixes:
     - 52.109.106.0/23
     - 52.111.192.0/24
     - 52.123.36.0/24
+    - 52.123.236.0/24
     - 57.164.0.0/17
     - 70.152.42.0/24
     - 151.206.69.128/25
@@ -196,6 +197,7 @@ address_prefixes:
     - 52.109.106.0/23
     - 52.111.192.0/24
     - 52.123.36.0/24
+    - 52.123.236.0/24
     - 57.164.0.0/17
     - 70.152.42.0/24
     - 151.206.69.128/25
@@ -251,6 +253,6 @@ address_prefixes:
     - 2a01:111:f403:e20d::/64
     - 2a01:111:f403:e20e::/64
   counts:
-    total: 119
-    ipv4: 70
+    total: 120
+    ipv4: 71
     ipv6: 49

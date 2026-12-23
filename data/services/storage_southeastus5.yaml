@@ -1,7 +1,7 @@
 id: Storage.SoutheastUS5
 name: Storage.SoutheastUS5
 metadata:
-  change_number: 1
+  change_number: 2
   region: southeastus5
   platform: Azure
   system_service: AzureStorage
@@ -18,9 +18,12 @@ address_prefixes:
     - 20.153.93.0/24
     - 57.150.246.0/23
     - 57.150.248.0/24
+    - 57.163.130.0/23
+    - 57.163.132.0/23
     - 135.130.8.0/23
     - 135.130.14.0/23
     - 135.130.76.0/23
+    - 145.190.215.0/24
     - 2603:1030:1503::/48
   ipv4:
     - 20.153.39.0/24
@@ -29,12 +32,15 @@ address_prefixes:
     - 20.153.93.0/24
     - 57.150.246.0/23
     - 57.150.248.0/24
+    - 57.163.130.0/23
+    - 57.163.132.0/23
     - 135.130.8.0/23
     - 135.130.14.0/23
     - 135.130.76.0/23
+    - 145.190.215.0/24
   ipv6:
     - 2603:1030:1503::/48
   counts:
-    total: 10
-    ipv4: 9
+    total: 13
+    ipv4: 12
     ipv6: 1

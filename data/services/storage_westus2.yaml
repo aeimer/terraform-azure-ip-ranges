@@ -1,7 +1,7 @@
 id: Storage.WestUS2
 name: Storage.WestUS2
 metadata:
-  change_number: 35
+  change_number: 36
   region: westus2
   platform: Azure
   system_service: AzureStorage
@@ -61,6 +61,7 @@ address_prefixes:
     - 57.150.234.0/23
     - 57.163.44.0/23
     - 57.163.72.0/23
+    - 57.163.126.0/23
     - 135.130.16.0/23
     - 135.130.48.0/23
     - 135.130.78.0/23
@@ -120,6 +121,7 @@ address_prefixes:
     - 57.150.234.0/23
     - 57.163.44.0/23
     - 57.163.72.0/23
+    - 57.163.126.0/23
     - 135.130.16.0/23
     - 135.130.48.0/23
     - 135.130.78.0/23
@@ -131,6 +133,6 @@ address_prefixes:
   ipv6:
     - 2603:1030:d01::/48
   counts:
-    total: 58
-    ipv4: 57
+    total: 59
+    ipv4: 58
     ipv6: 1
